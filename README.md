@@ -22,7 +22,7 @@ An end-to-end, high-performance concurrent Web Scraping and Analytics Pipeline e
 ### Step 1: Clone Workspace & Activate Environment
 ```bash
 git clone https://github.com
-cd quode-assignment
+cd qode-assignment
 
 # Activate your assignment environment setup
 conda activate quota-env
