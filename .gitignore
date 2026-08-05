@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments and Virtual Directories
+.env
+.venv
+env/
+venv/
+quota-env/
+.ipynb_checkpoints/
+
+# Local Operating System Artifacts
+.DS_Store
+Thumbs.db
+
+# Live Application Engine Pipeline Logs
+*.log
