@@ -1,11 +1,11 @@
 # 📈 Real-Time Quantitative Trading Signal Processing Pipeline
 
-An end-to-end, high-performance concurrent Web Scraping and Analytics Pipeline engineered to harvest financial commentary from X (formerly Twitter) regarding the Indian stock market (`#nifty50`, `#sensex`, `#intraday`, `#banknifty`). It processes text components in real time and transforms unstructured market data into clear algorithmic trading signals.
+An end-to-end, high-performance concurrent Web Scraping and Analytics Pipeline engineered to harvest financial commentary from X (formerly Twitter) regarding the Indian stock market (`#nifty50`, `#sensex`, `#intraday`, `#banknifty`). It processes text components sequentially and transforms unstructured market data into clear algorithmic trading signals.
 
 ---
 
 ## 🏗️ Architecture Blueprint
-- **Concurrency Model:** Multi-threaded Producer-Consumer pipeline framework. The Producer manages browser automation and DOM parsing, while the Consumer thread handles validation checks, deduplication, and signal transformations.
+- **Ingestion Strategy:** A decoupled two-step production workflow. Step 1 drives Chrome natively to extract raw feed cards directly into a flat text verification CSV layer. Step 2 instantly ingests that CSV to apply multilingual script normalization, handle cryptographic hashing, and output an optimized binary storage schema.
 - **Deduplication Engine:** Generates unique, memory-efficient 32-byte SHA-256 cryptographic hashes for text body structures to guarantee O(1) duplicate elimination.
 - **Storage Tier:** Columns are dictionary-encoded and compressed using Snappy directly into Apache Parquet schemas, optimizing storage and reducing file sizes by up to 75%.
 - **Text-to-Signal Engineering:** Merges localized Indian financial sentiment keyword arrays with sparse TF-IDF vectors to generate rolling, Z-score normalized trading indicators bounded by a 95% statistical confidence margin.
@@ -22,7 +22,7 @@ An end-to-end, high-performance concurrent Web Scraping and Analytics Pipeline e
 ### Step 1: Clone Workspace & Activate Environment
 ```bash
 git clone https://github.com
-cd qode-assignment
+cd quode-assignment
 
 # Activate your assignment environment setup
 conda activate quota-env
@@ -35,14 +35,14 @@ python -m pip install -r requirements.txt
 
 ### Step 3: Run the Ingestion Pipeline
 1. Open Google Chrome on your Mac, navigate to `x.com`, right click -> **Inspect** -> **Application** -> **Cookies** -> Copy the long string value matching `auth_token`.
-2. Open `src/scraper.py` inside VS Code, go to line 28, and paste your active token inside the quotes: `X_AUTH_TOKEN = "your_token_here"`.
+2. Open `src/scraper.py` inside VS Code, go to line 31, and paste your active token inside the quotes: `X_AUTH_TOKEN = "your_token_here"`.
 3. Run this terminal command to clear out background processes and start scraping:
 ```bash
 pkill -f chromedriver && python src/scraper.py
 ```
 
 ### Step 4: Execute the Quantitative Analytics Engine
-Once `concurrent_trading_signals.parquet` compiles inside your outputs folder, execute the data science processor module to run your analytics:
+Once `concurrent_trading_signals.parquet` compiles inside your `data/outputs/` folder directory, execute the data science processor module to run your analytics:
 ```bash
 python src/analytics.py
 ```
