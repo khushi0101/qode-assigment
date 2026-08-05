@@ -1,0 +1,145 @@
+2026-08-05 08:45:17,739 [INFO] ====== WebDriver manager ======
+2026-08-05 08:45:17,896 [INFO] Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 08:45:19,324 [INFO] Opening domain base path context...
+2026-08-05 08:45:21,975 [INFO] Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:45:42,459 [CRITICAL] Handshake Rejection Connection Fault: Message: 
+Stacktrace:
+0   chromedriver                        0x00000001052cb6fc chromedriver + 5945084
+1   chromedriver                        0x0000000104d6c4e8 chromedriver + 312552
+2   chromedriver                        0x0000000104db596c chromedriver + 612716
+3   chromedriver                        0x0000000104df4c94 chromedriver + 871572
+4   chromedriver                        0x0000000104dab33c chromedriver + 570172
+5   chromedriver                        0x0000000105290a04 chromedriver + 5704196
+6   chromedriver                        0x0000000105294284 chromedriver + 5718660
+7   chromedriver                        0x0000000105276880 chromedriver + 5597312
+8   chromedriver                        0x0000000105294b18 chromedriver + 5720856
+9   chromedriver                        0x00000001052679f8 chromedriver + 5536248
+10  chromedriver                        0x00000001052b940c chromedriver + 5870604
+11  chromedriver                        0x00000001052b956c chromedriver + 5870956
+12  chromedriver                        0x00000001052cb354 chromedriver + 5944148
+13  libsystem_pthread.dylib             0x000000018a5272e0 _pthread_start + 132
+14  libsystem_pthread.dylib             0x000000018a5220f8 thread_start + 4
+
+2026-08-05 08:45:42,602 [INFO] System engine closed safely.
+2026-08-05 08:46:25,124 [INFO] ====== WebDriver manager ======
+2026-08-05 08:46:25,277 [INFO] Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 08:46:26,644 [INFO] Opening domain base path context...
+2026-08-05 08:46:29,312 [INFO] Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:46:30,733 [INFO] [SUCCESS] Token session handshake authorized and active.
+2026-08-05 08:46:30,733 [INFO] Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 08:46:33,630 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:46:33,728 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #nifty50.
+2026-08-05 08:49:23,019 [WARNING] Feed path saturation hit for token group #nifty50. Shifting early.
+2026-08-05 08:49:23,020 [INFO] Opening Chronological Stream Channel Vector: #sensex since:2026-08-04
+2026-08-05 08:49:25,327 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:49:25,415 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #sensex.
+2026-08-05 08:52:18,845 [WARNING] Feed path saturation hit for token group #sensex. Shifting early.
+2026-08-05 08:52:18,846 [INFO] Opening Chronological Stream Channel Vector: #intraday since:2026-08-04
+2026-08-05 08:52:21,139 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:52:21,230 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #intraday.
+2026-08-05 08:53:30,660 [WARNING] Feed path saturation hit for token group #intraday. Shifting early.
+2026-08-05 08:53:30,661 [INFO] Opening Chronological Stream Channel Vector: #banknifty since:2026-08-04
+2026-08-05 08:53:32,555 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:53:33,165 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #banknifty.
+2026-08-05 08:54:43,768 [WARNING] Feed path saturation hit for token group #banknifty. Shifting early.
+2026-08-05 08:54:43,774 [INFO] Writing all raw text records out to initial destination: data/outputs/raw_market_tweets.csv
+2026-08-05 08:54:43,826 [INFO] [SUCCESS] Step 1 finished. Raw CSV successfully built.
+2026-08-05 08:54:44,212 [INFO] ----------------------------------------------------------
+2026-08-05 08:54:44,212 [INFO] STEP 2 START: Reading raw data from data/outputs/raw_market_tweets.csv...
+2026-08-05 08:54:44,218 [INFO] Initializing multi-lingual Unicode sanitization and text normalization...
+2026-08-05 08:54:44,233 [INFO] Executing cryptographic row deduplication passes...
+2026-08-05 08:54:44,237 [INFO] Compiling algorithmic trading features and metadata fields...
+2026-08-05 08:54:44,240 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51379): Failed to establish a new connection: [Errno 61] Connection refused")': /session/fce6239b42660d5d265cf7d73aced5f0
+2026-08-05 08:54:44,240 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51379): Failed to establish a new connection: [Errno 61] Connection refused")': /session/fce6239b42660d5d265cf7d73aced5f0
+2026-08-05 08:54:44,241 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51379): Failed to establish a new connection: [Errno 61] Connection refused")': /session/fce6239b42660d5d265cf7d73aced5f0
+2026-08-05 08:54:44,241 [INFO] System engine closed safely.
+2026-08-05 08:56:44,768 [INFO] ----------------------------------------------------------
+2026-08-05 08:56:44,768 [INFO] STEP 2 START: Reading raw data from data/outputs/raw_market_tweets.csv...
+2026-08-05 08:56:44,768 [ERROR] Pipeline Conversion Aborted: Source raw CSV is missing.
+2026-08-05 08:56:44,768 [INFO] System engine closed safely.
+2026-08-05 08:56:53,801 [INFO] ====== WebDriver manager ======
+2026-08-05 08:56:53,949 [INFO] Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 08:56:55,275 [INFO] Opening domain base path context...
+2026-08-05 08:56:57,884 [INFO] Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:56:59,375 [INFO] [SUCCESS] Token session handshake authorized and active.
+2026-08-05 08:56:59,375 [INFO] Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 08:57:01,711 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:57:01,819 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #nifty50.
+2026-08-05 08:58:09,046 [WARNING] Feed path saturation hit for token group #nifty50. Shifting early.
+2026-08-05 08:58:09,048 [INFO] Opening Chronological Stream Channel Vector: #sensex since:2026-08-04
+2026-08-05 08:58:11,289 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:58:11,398 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #sensex.
+2026-08-05 08:59:21,999 [WARNING] Feed path saturation hit for token group #sensex. Shifting early.
+2026-08-05 08:59:22,000 [INFO] Opening Chronological Stream Channel Vector: #intraday since:2026-08-04
+2026-08-05 08:59:23,779 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 08:59:23,873 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #intraday.
+2026-08-05 09:00:30,340 [WARNING] Feed path saturation hit for token group #intraday. Shifting early.
+2026-08-05 09:00:30,341 [INFO] Opening Chronological Stream Channel Vector: #banknifty since:2026-08-04
+2026-08-05 09:00:31,940 [INFO] Query submitted natively. Waiting for results layout container...
+2026-08-05 09:00:32,526 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #banknifty.
+2026-08-05 09:01:40,306 [WARNING] Feed path saturation hit for token group #banknifty. Shifting early.
+2026-08-05 09:01:40,307 [INFO] Writing all raw text records out to initial destination: data/outputs/raw_market_tweets.csv
+2026-08-05 09:01:40,344 [INFO] [SUCCESS] Step 1 finished. Raw CSV successfully built.
+2026-08-05 09:01:40,724 [INFO] ----------------------------------------------------------
+2026-08-05 09:01:40,724 [INFO] STEP 2 START: Reading raw data from data/outputs/raw_market_tweets.csv...
+2026-08-05 09:01:40,726 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=54508): Failed to establish a new connection: [Errno 61] Connection refused")': /session/8bce7769ad36871bce397de2fce35080
+2026-08-05 09:01:40,727 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=54508): Failed to establish a new connection: [Errno 61] Connection refused")': /session/8bce7769ad36871bce397de2fce35080
+2026-08-05 09:01:40,727 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=54508): Failed to establish a new connection: [Errno 61] Connection refused")': /session/8bce7769ad36871bce397de2fce35080
+2026-08-05 09:01:40,727 [INFO] System engine closed safely.
+2026-08-05 09:04:06,019 [INFO] ====== WebDriver manager ======
+2026-08-05 09:04:06,177 [INFO] Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 09:04:07,500 [INFO] Opening domain base path context...
+2026-08-05 09:04:10,115 [INFO] Cookie injected. Loading active timeline dashboard...
+2026-08-05 09:04:11,734 [INFO] [SUCCESS] Token session handshake authorized and active.
+2026-08-05 09:04:11,735 [INFO] Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 09:04:11,867 [INFO] System engine closed safely.
+2026-08-05 09:05:49,720 [INFO] ====== WebDriver manager ======
+2026-08-05 09:05:49,871 [INFO] Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 09:05:51,066 [INFO] Opening domain base path context...
+2026-08-05 09:05:54,022 [INFO] Cookie injected. Loading active timeline dashboard...
+2026-08-05 09:06:09,412 [WARNING] [ALERT] Active token was rejected or expired by X authentication servers.
+2026-08-05 09:06:09,413 [WARNING] [ACTION REQUIRED] Please click and manually complete the login inside the open Chrome window now!
+2026-08-05 09:06:35,275 [WARNING] User-directed pipeline manual execution abort initialized.
+2026-08-05 09:06:35,279 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(54, 'Connection reset by peer')': /session/f396c498738d911ece540b378c630a95
+2026-08-05 09:06:35,280 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57331): Failed to establish a new connection: [Errno 61] Connection refused")': /session/f396c498738d911ece540b378c630a95
+2026-08-05 09:06:35,281 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57331): Failed to establish a new connection: [Errno 61] Connection refused")': /session/f396c498738d911ece540b378c630a95
+2026-08-05 09:06:35,282 [INFO] System engine closed safely.
+2026-08-05 09:06:36,906 [INFO] ====== WebDriver manager ======
+2026-08-05 09:06:36,993 [INFO] Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 09:06:37,753 [INFO] Opening domain base path context...
+2026-08-05 09:06:40,376 [INFO] Cookie injected. Loading active timeline dashboard...
+2026-08-05 09:06:41,739 [INFO] [SUCCESS] Token session handshake authorized and active.
+2026-08-05 09:06:41,739 [INFO] Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 09:06:47,882 [INFO] Query submitted natively via UI box. Waiting for results layout container...
+2026-08-05 09:06:48,501 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #nifty50.
+2026-08-05 09:10:38,560 [WARNING] Feed path saturation hit for token group #nifty50. Shifting early.
+2026-08-05 09:10:38,562 [INFO] Opening Chronological Stream Channel Vector: #sensex since:2026-08-04
+2026-08-05 09:10:44,428 [INFO] Query submitted natively via UI box. Waiting for results layout container...
+2026-08-05 09:10:44,549 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #sensex.
+2026-08-05 09:12:35,831 [WARNING] Feed path saturation hit for token group #sensex. Shifting early.
+2026-08-05 09:12:35,832 [INFO] Opening Chronological Stream Channel Vector: #intraday since:2026-08-04
+2026-08-05 09:12:41,379 [INFO] Query submitted natively via UI box. Waiting for results layout container...
+2026-08-05 09:12:41,478 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #intraday.
+2026-08-05 09:13:50,634 [WARNING] Feed path saturation hit for token group #intraday. Shifting early.
+2026-08-05 09:13:50,635 [INFO] Opening Chronological Stream Channel Vector: #banknifty since:2026-08-04
+2026-08-05 09:13:56,320 [INFO] Query submitted natively via UI box. Waiting for results layout container...
+2026-08-05 09:13:56,411 [INFO] [ACTIVE VIEWPORT] Chronological live stream locked for #banknifty.
+2026-08-05 09:15:02,093 [WARNING] Feed path saturation hit for token group #banknifty. Shifting early.
+2026-08-05 09:15:02,093 [INFO] Writing all raw text records out to initial destination: data/outputs/raw_market_tweets.csv
+2026-08-05 09:15:02,160 [INFO] [SUCCESS] Step 1 finished. Raw CSV successfully built.
+2026-08-05 09:15:02,576 [INFO] ----------------------------------------------------------
+2026-08-05 09:15:02,576 [INFO] STEP 2 START: Reading raw data from data/outputs/raw_market_tweets.csv...
+2026-08-05 09:15:02,582 [INFO] Initializing multi-lingual Unicode Area validation and text normalization...
+2026-08-05 09:15:02,595 [INFO] Executing cryptographic row deduplication passes...
+2026-08-05 09:15:02,600 [INFO] Compiling algorithmic trading features and metadata fields...
+2026-08-05 09:15:02,603 [INFO] Serializing clean structured dataset into Parquet layout: data/outputs/concurrent_trading_signals.parquet
+2026-08-05 09:15:02,641 [INFO] ==========================================================
+2026-08-05 09:15:02,641 [INFO] [SUCCESS] Final Parquet File Successfully Constructed!
+2026-08-05 09:15:02,641 [INFO] Total Unique Records Saved: 518
+2026-08-05 09:15:02,641 [INFO] Raw Input CSV Size: 112.58 KB
+2026-08-05 09:15:02,641 [INFO] Optimized Parquet Size: 80.12 KB
+2026-08-05 09:15:02,641 [INFO] ==========================================================
+2026-08-05 09:15:02,642 [WARNING] Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57602): Failed to establish a new connection: [Errno 61] Connection refused")': /session/cffc8a13d9c6496b6369245e411965ad
+2026-08-05 09:15:02,642 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57602): Failed to establish a new connection: [Errno 61] Connection refused")': /session/cffc8a13d9c6496b6369245e411965ad
+2026-08-05 09:15:02,642 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=57602): Failed to establish a new connection: [Errno 61] Connection refused")': /session/cffc8a13d9c6496b6369245e411965ad
+2026-08-05 09:15:02,643 [INFO] System engine closed safely.

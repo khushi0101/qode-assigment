@@ -1,0 +1,72 @@
+2026-08-05 08:27:01,431 [INFO] (DataConsumer) Asynchronous consumer processing core online.
+2026-08-05 08:27:01,433 [INFO] (MainThread) ====== WebDriver manager ======
+2026-08-05 08:27:01,641 [INFO] (MainThread) Get LATEST chromedriver version for google-chrome
+2026-08-05 08:27:01,747 [INFO] (MainThread) Get LATEST chromedriver version for google-chrome
+2026-08-05 08:27:01,831 [INFO] (MainThread) WebDriver version 150.0.7871.124 selected
+2026-08-05 08:27:01,833 [INFO] (MainThread) Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.124/mac-arm64/chromedriver-mac-arm64.zip
+2026-08-05 08:27:01,833 [INFO] (MainThread) About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/150.0.7871.124/mac-arm64/chromedriver-mac-arm64.zip
+2026-08-05 08:27:01,925 [INFO] (MainThread) Driver downloading response is 200
+2026-08-05 08:27:02,683 [INFO] (MainThread) Driver has been saved in cache [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124]
+2026-08-05 08:27:04,111 [INFO] (MainThread) Opening clean domain base path context...
+2026-08-05 08:27:06,778 [INFO] (MainThread) Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:27:08,229 [INFO] (MainThread) [SUCCESS] Token session handshake authorized and active.
+2026-08-05 08:27:08,229 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 08:27:08,236 [INFO] (DataConsumer) Data Consumer pipeline shutting down cleanly.
+2026-08-05 08:27:08,381 [INFO] (MainThread) Concurrent Ingestion Engine cleanly disconnected.
+2026-08-05 08:28:54,985 [INFO] (DataConsumer) Asynchronous consumer processing core online.
+2026-08-05 08:28:54,987 [INFO] (MainThread) ====== WebDriver manager ======
+2026-08-05 08:28:55,149 [INFO] (MainThread) Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 08:28:56,478 [INFO] (MainThread) Opening clean domain base path context...
+2026-08-05 08:28:59,154 [INFO] (MainThread) Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:29:00,591 [INFO] (MainThread) [SUCCESS] Token session handshake authorized and active.
+2026-08-05 08:29:00,592 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 08:29:00,597 [INFO] (DataConsumer) Data Consumer pipeline shutting down cleanly.
+2026-08-05 08:29:00,725 [INFO] (MainThread) Concurrent Ingestion Engine cleanly disconnected.
+2026-08-05 08:30:02,837 [INFO] (DataConsumer) Asynchronous consumer processing core online.
+2026-08-05 08:30:02,838 [INFO] (MainThread) ====== WebDriver manager ======
+2026-08-05 08:30:02,981 [INFO] (MainThread) Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 08:30:04,337 [INFO] (MainThread) Opening clean domain base path context...
+2026-08-05 08:30:06,980 [INFO] (MainThread) Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:30:08,374 [INFO] (MainThread) [SUCCESS] Token session handshake authorized and active.
+2026-08-05 08:30:08,375 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 08:30:10,629 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:30:10,739 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #nifty50 live feeds.
+2026-08-05 08:31:20,888 [WARNING] (MainThread) Feed path saturation hit for token group #nifty50. Shifting vectors early.
+2026-08-05 08:31:20,890 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #sensex since:2026-08-04
+2026-08-05 08:31:23,012 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:31:23,109 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #sensex live feeds.
+2026-08-05 08:32:33,548 [WARNING] (MainThread) Feed path saturation hit for token group #sensex. Shifting vectors early.
+2026-08-05 08:32:33,550 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #intraday since:2026-08-04
+2026-08-05 08:32:35,252 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:32:35,352 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #intraday live feeds.
+2026-08-05 08:33:47,581 [WARNING] (MainThread) Feed path saturation hit for token group #intraday. Shifting vectors early.
+2026-08-05 08:33:47,581 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #banknifty since:2026-08-04
+2026-08-05 08:33:49,196 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:33:49,301 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #banknifty live feeds.
+2026-08-05 08:34:59,355 [WARNING] (MainThread) Feed path saturation hit for token group #banknifty. Shifting vectors early.
+2026-08-05 08:34:59,356 [INFO] (DataConsumer) Data Consumer pipeline shutting down cleanly.
+2026-08-05 08:34:59,703 [INFO] (MainThread) Concurrent Ingestion Engine cleanly disconnected.
+2026-08-05 08:37:43,068 [INFO] (DataConsumer) Asynchronous consumer processing core online.
+2026-08-05 08:37:43,070 [INFO] (MainThread) ====== WebDriver manager ======
+2026-08-05 08:37:43,216 [INFO] (MainThread) Driver [/Users/khushiagrawal/.wdm/drivers/chromedriver/mac-arm64/150.0.7871.124/chromedriver-mac-arm64/chromedriver] found in cache by browser version
+2026-08-05 08:37:44,514 [INFO] (MainThread) Opening clean domain base path context...
+2026-08-05 08:37:47,155 [INFO] (MainThread) Cookie injected. Loading active timeline dashboard...
+2026-08-05 08:37:48,543 [INFO] (MainThread) [SUCCESS] Token session handshake authorized and active.
+2026-08-05 08:37:48,543 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #nifty50 since:2026-08-04
+2026-08-05 08:37:50,729 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:37:50,840 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #nifty50 live feeds.
+2026-08-05 08:38:58,000 [WARNING] (MainThread) Feed path saturation hit for token group #nifty50. Shifting vectors early.
+2026-08-05 08:38:58,002 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #sensex since:2026-08-04
+2026-08-05 08:39:00,181 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:39:00,338 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #sensex live feeds.
+2026-08-05 08:40:11,393 [WARNING] (MainThread) Feed path saturation hit for token group #sensex. Shifting vectors early.
+2026-08-05 08:40:11,395 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #intraday since:2026-08-04
+2026-08-05 08:40:13,090 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:40:13,713 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #intraday live feeds.
+2026-08-05 08:41:21,263 [WARNING] (MainThread) Feed path saturation hit for token group #intraday. Shifting vectors early.
+2026-08-05 08:41:21,264 [INFO] (MainThread) Opening Chronological Stream Channel Vector: #banknifty since:2026-08-04
+2026-08-05 08:41:23,109 [INFO] (MainThread) Query submitted natively via UI elements. Waiting for results layout...
+2026-08-05 08:41:23,203 [INFO] (MainThread) [ACTIVE STREAM] Focus locked onto #banknifty live feeds.
+2026-08-05 08:42:30,796 [WARNING] (MainThread) Feed path saturation hit for token group #banknifty. Shifting vectors early.
+2026-08-05 08:42:30,798 [INFO] (DataConsumer) Data Consumer pipeline shutting down cleanly.
+2026-08-05 08:42:31,130 [INFO] (MainThread) Concurrent Ingestion Engine cleanly disconnected.
