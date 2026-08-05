@@ -25,7 +25,7 @@ git clone https://github.com
 cd qode-assignment
 
 # Activate your assignment environment setup
-conda activate quota-env
+conda activate qode-env
 ```
 
 ### Step 2: Install Required Libraries
