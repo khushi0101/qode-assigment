@@ -31,7 +31,7 @@ logger = logging.getLogger("Ingestion-Engine")
 # ==============================================================================
 # PIPELINE DATA EXECUTION PARAMETERS
 # ==============================================================================
-X_AUTH_TOKEN = "a459938927b6b381a1da299ab7f6aea3e0adb6e0"
+X_AUTH_TOKEN = "your_token_here"
 TARGET_TOTAL_TWEETS = 2000  
 TARGET_HASHTAGS = ["#nifty50", "#sensex", "#intraday", "#banknifty"]
 
